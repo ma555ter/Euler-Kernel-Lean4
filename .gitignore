@@ -1,1 +1,10 @@
 /.lake
+
+native/*.o
+native/*.dylib
+
+native/*.o
+native/*.dylib
+
+native/*.o
+native/*.dylib
