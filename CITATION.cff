@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use Euler-Kernel-Lean4 in your research or formal verification work, please cite it using these metadata."
+title: "Euler-Kernel-Lean4: Formal Verification in Lean 4 (v4.36.0) & Differential x86-64/AVX2 FFI Suite"
+version: 1.0.0
+doi: 10.5281/zenodo.25025114
+date-released: 2026-12-10
+url: "https://https://github.com"
+repository-code: "https://github.com{repo}"
+license: MIT
+authors:
+  - alias: "ma555ter"
+    name: "Sergey Loginov"
+    orcid: "https://orcid.org/0009-0004-1837-2053"
+keywords:
+  - lean4
+  - formal-verification
+  - theorem-proving
+  - differential-testing
+  - octonions
+  - klein-bottle
+  - x86-64-assembly
+  - avx2-simd
