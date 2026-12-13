@@ -6,7 +6,7 @@
 [![Verified Core DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24680285.svg)](https://doi.org/10.5281/zenodo.24680285)
 
 > *«Вселенная не играет в кости. Не её масштаб.»*  
-> *Посвящается памяти моего деда, — механика с абсолютным слухом, который был моим педантичным романтиком, архивом смысла.*
+> *To the memory of my grandpa — a mechanic with absolute pitch, my pedantic romantic, an archive of meaning.*
 
 Formal verification of the mathematical and machine-level core of **Euler-Kernel** in the **Lean 4 (`v4.36.0`)** interactive theorem prover, paired with a cross-platform differential FFI test suite (`macho64` on macOS and `elf64` on Linux) covering **all 6 x86-64 / AVX2 assembly modules** in `src/*.asm`.
 
